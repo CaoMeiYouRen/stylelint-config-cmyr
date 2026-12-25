@@ -205,6 +205,13 @@ npm test
 pnpm test
 ```
 
+## 🔐 依赖安全与定向 Override
+
+`pnpm-workspace.yaml` 包含一项定向安全 override：`htmlparser2@9.1.0>domutils` → `4.1.2`，用于修复运行时传递依赖 `postcss-html@2.0.1 → htmlparser2@9.1.0 → domutils@3.2.2` 的 Dependabot High 告警（#71/#72，GHSA-42h4 / GHSA-67qx）。
+
+- 该 override 仅作用于本仓库安装与锁文件；**下游消费者不会继承本仓库 `pnpm.overrides`**，需在自己的根配置做等价定向 override 或等待上游 `postcss-html` 升级到 `htmlparser2 >= 11` / `domutils >= 4`。
+- 兼容性评估、验证命令、告警影响与移除/复核条件见 [SECURITY.md](./SECURITY.md)。
+
 ## 💡 最佳实践
 
 ### 1. Git Hooks 集成
