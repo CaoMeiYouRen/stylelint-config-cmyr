@@ -1,5 +1,13 @@
 # stylelint-config-cmyr
 
+## [1.1.1](https://github.com/CaoMeiYouRen/stylelint-config-cmyr/compare/v1.1.0...v1.1.1) (2026-12-25)
+
+
+### 🐛 Bug 修复
+
+* **deps:** 定向覆盖 domutils 至 4.1.2 修复 High 安全告警 ([b42228f](https://github.com/CaoMeiYouRen/stylelint-config-cmyr/commit/b42228f))
+* **release:** 升级 semantic-release 依赖修复发布笔记生成 ([6238c8b](https://github.com/CaoMeiYouRen/stylelint-config-cmyr/commit/6238c8b))
+
 # [1.1.0](https://github.com/CaoMeiYouRen/stylelint-config-cmyr/compare/v1.0.0...v1.1.0) (2026-11-11)
 
 
